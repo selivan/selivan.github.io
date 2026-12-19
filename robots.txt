@@ -3,6 +3,8 @@ layout: null
 ---
 # Some known AI learning bots from https://github.com/ai-robots-txt/ai.robots.txt
 User-agent: __usage_ai-training
+User-agent: ClarityBot
+User-agent: Scout
 User-agent: AddSearchBot
 User-agent: AgentDataBot
 User-agent: AgentTimes
